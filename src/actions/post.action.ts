@@ -53,7 +53,7 @@ export async function getPosts() {
             },
           },
           orderBy: {
-            createdAt: "desc",
+            createdAt: "asc",
           },
         },
         likes: {
@@ -82,7 +82,7 @@ export async function toggleLike(postId: string) {
     const userId = await getDbUserId();
     if (!userId) return;
 
-    // checks if like exists
+    // check if like exists
     const existingLike = await prisma.like.findUnique({
       where: {
         userId_postId: {
@@ -155,9 +155,9 @@ export async function createComment(postId: string, content: string) {
 
     if (!post) throw new Error("Post not found");
 
-    // Creates comment and notification in a transaction
+    // Create comment and notification in a transaction
     const [comment] = await prisma.$transaction(async (tx) => {
-      // Creates comment first
+      // Create comment first
       const newComment = await tx.comment.create({
         data: {
           content,
@@ -166,7 +166,7 @@ export async function createComment(postId: string, content: string) {
         },
       });
 
-      // Creates notification if commenting on someone else's post
+      // Create notification if commenting on someone else's post
       if (post.authorId !== userId) {
         await tx.notification.create({
           data: {
