@@ -3,6 +3,7 @@ import { currentUser } from "@clerk/nextjs/server";
 import { syncUser } from "@/actions/user.action";
 import DesktopNavbar from "./DesktopNavbar";
 import MobileNavbar from "./MobileNavbar";
+import { PawPrint } from "lucide-react";
 
 async function Navbar() {
   const user = await currentUser();
@@ -12,11 +13,13 @@ async function Navbar() {
       <div className="max-w-7xl mx-auto px-4">
         <div className="flex items-center justify-between h-16">
           <div className="flex items-center">
-            <Link
-              href="/"
-              className="text-xl font-bold text-primary font-mono tracking-wider"
-            >
-              NEXO
+            <Link href="/" className="flex items-center gap-3">
+              <div className="p-2 bg-primary/10 rounded">
+                <PawPrint className="w-6 h-6 text-primary" />
+              </div>
+              <span className="text-2xl font-bold font-mono">
+                NE<span className="text-gray-500">XO</span>
+              </span>
             </Link>
           </div>
 
