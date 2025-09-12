@@ -2,6 +2,7 @@
 
 import {
   BellIcon,
+  Github,
   HomeIcon,
   LogOutIcon,
   MenuIcon,
@@ -39,6 +40,16 @@ function MobileNavbar() {
         <MoonIcon className="absolute h-[1.2rem] w-[1.2rem] rotate-90 scale-0 transition-all dark:rotate-0 dark:scale-100" />
         <span className="sr-only">Toggle theme</span>
       </Button>
+      <a
+        href="https://github.com/AmanRai8/social-media-app"
+        target="_blank"
+        rel="noopener noreferrer"
+        className="flex items-center gap-3"
+      >
+        <div className="p-1.5 bg-primary/10 rounded">
+          <Github className="w-10 h-7.5 hover:text-primary transition-colors" />
+        </div>
+      </a>
 
       <Sheet open={showMobileMenu} onOpenChange={setShowMobileMenu}>
         <SheetTrigger asChild>
