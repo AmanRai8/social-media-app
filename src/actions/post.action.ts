@@ -53,7 +53,7 @@ export async function getPosts() {
             },
           },
           orderBy: {
-            createdAt: "asc",
+            createdAt: "desc",
           },
         },
         likes: {
