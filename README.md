@@ -1,4 +1,4 @@
-# 🌐 Social Media App
+# 🌐 NEXO
 
 <p align="center">
   <a href="https://github.com/AmanRai8/social-media-app/stargazers">
@@ -19,25 +19,11 @@ A modern, interactive, full-stack **social media web application** built with **
 
 ---
 
-## 🎬 Demo
-
-Check out the live demo here:  
-[🔗 Social Media App](https://nexo69.vercel.app/)
-
-Animated walkthroughs:
-
-![Feed Animation](https://media.giphy.com/media/your-feed-animation.gif)
-![Reactions Animation](https://media.giphy.com/media/your-reactions-animation.gif)
-![Comments Animation](https://media.giphy.com/media/your-comments-animation.gif)
-
----
-
 ## ✨ Features
 
 - ✅ User authentication via [Clerk](https://clerk.com/)
 - 📝 Create, edit, and delete posts with optional images
 - ❤️ Like posts
-- 😂 React to posts with multiple emoji types
 - 💬 Comment on posts
 - 👥 Follow/unfollow users
 - 🛎️ Real-time notifications for likes, reactions, and comments
@@ -54,6 +40,34 @@ Animated walkthroughs:
 | Database       | PostgreSQL                         |
 | Authentication | Clerk                              |
 | Deployment     | Vercel / Netlify                   |
+
+---
+
+## 📱 Screenshots
+
+**Authentication Page**
+
+![SignIn Page](./public/signIn.png)
+
+**Home**
+
+![Home Screenshot](./public/home.png)
+
+**Notificaiton Page**
+
+![notification](./public/notification.png)
+
+## [⬆ Back to Top](#-NEXO)
+
+**Profile Page**
+
+![Profile1](./public/profile1.png)
+
+![Profile2](./public/profile2.png)
+
+**Feedback Form**
+
+![Feedback Screenshot](./public/feedback.png)
 
 ---
 
@@ -105,4 +119,4 @@ Contributions are welcome!
 4. Push (`git push origin feature-branch`)
 5. Open a Pull Request
 
-## [⬆ Back to Top](#-social-media-app)
+## [⬆ Back to Top](#-NEXO)
