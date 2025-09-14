@@ -36,9 +36,14 @@ export default function RootLayout({
         >
           <ThemeProvider
             attribute="class"
-            defaultTheme="system"
+            defaultTheme="dark"
             enableSystem
             disableTransitionOnChange
+            value={{
+              light: "light",
+              dark: "dark",
+              neon: "neon",
+            }}
           >
             <div className="min-h-screen">
               <Navbar />
